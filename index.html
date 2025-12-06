@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Happy Birthday! 🎂</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        .container {
+            background: white;
+            border-radius: 24px;
+            padding: 40px;
+            max-width: 900px;
+            width: 100%;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            text-align: center;
+        }
+        
+        .header {
+            margin-bottom: 40px;
+        }
+        
+        h1 {
+            color: #ff6b8b;
+            font-size: 3em;
+            margin-bottom: 15px;
+            background: linear-gradient(45deg, #ff6b8b, #ff8e53);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .subtitle {
+            color: #666;
+            font-size: 1.2em;
+            line-height: 1.6;
+        }
+        
+        .qr-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+            margin: 40px 0;
+        }
+        
+        @media (max-width: 600px) {
+            .qr-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        .qr-card {
+            background: #f8f9ff;
+            border-radius: 16px;
+            padding: 25px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 2px solid #e6ecff;
+        }
+        
+        .qr-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(106, 17, 203, 0.15);
+        }
+        
+        .qr-code {
+            width: 200px;
+            height: 200px;
+            margin: 0 auto 20px;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 3px solid white;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .qr-code img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .gift-number {
+            display: inline-block;
+            background: linear-gradient(45deg, #6a11cb, #2575fc);
+            color: white;
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            line-height: 36px;
+            margin-bottom: 12px;
+            font-weight: bold;
+        }
+        
+        .gift-title {
+            color: #333;
+            font-size: 1.3em;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+        
+        .gift-hint {
+            color: #666;
+            font-size: 0.95em;
+            font-style: italic;
+        }
+        
+        .instructions {
+            background: #fff9e6;
+            border-radius: 12px;
+            padding: 20px;
+            margin-top: 40px;
+            border-left: 5px solid #ffcc00;
+        }
+        
+        .instructions h3 {
+            color: #e6a700;
+            margin-bottom: 10px;
+        }
+        
+        .footer {
+            margin-top: 30px;
+            color: #888;
+            font-size: 0.9em;
+        }
+        
+        .heart {
+            color: #ff6b8b;
+            animation: heartbeat 1.5s infinite;
+        }
+        
+        @keyframes heartbeat {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🎁 Your Birthday Treasure Hunt! 🎂</h1>
+            <p class="subtitle">Four surprises are waiting for you!<br>Scan each QR code below to reveal your gifts.</p>
+        </div>
+        
+        <div class="qr-grid">
+            <!-- Gift 1 -->
+            <div class="qr-card">
+                <div class="gift-number">1</div>
+                <div class="qr-code">
+                    <!-- REPLACE THIS WITH YOUR FIRST QR CODE -->
+                    <img src="gift1.png" alt="Gift 1 QR Code">
+                </div>
+                <div class="gift-title">The First Surprise</div>
+                <p class="gift-hint">Start your adventure here!</p>
+            </div>
+            
+            <!-- Gift 2 -->
+            <div class="qr-card">
+                <div class="gift-number">2</div>
+                <div class="qr-code">
+                    <!-- REPLACE THIS WITH YOUR SECOND QR CODE -->
+                    <img src="gift2.png" alt="Gift 2 QR Code">
+                </div>
+                <div class="gift-title">Memory Lane</div>
+                <p class="gift-hint">A little trip down memory lane...</p>
+            </div>
+            
+            <!-- Gift 3 -->
+            <div class="qr-card">
+                <div class="gift-number">3</div>
+                <div class="qr-code">
+                    <!-- REPLACE THIS WITH YOUR THIRD QR CODE -->
+                    <img src="gift3.png" alt="Gift 3 QR Code">
+                </div>
+                <div class="gift-title">Something Sweet</div>
+                <p class="gift-hint">For your sweet tooth!</p>
+            </div>
+            
+            <!-- Gift 4 -->
+            <div class="qr-card">
+                <div class="gift-number">4</div>
+                <div class="qr-code">
+                    <!-- REPLACE THIS WITH YOUR FOURTH QR CODE -->
+                    <img src="gift4.png" alt="Gift 4 QR Code">
+                </div>
+                <div class="gift-title">The Finale</div>
+                <p class="gift-hint">The grand finale awaits!</p>
+            </div>
+        </div>
+        
+        <div class="instructions">
+            <h3>📱 How to Unlock Your Gifts:</h3>
+            <p>1. Open your phone's camera or QR scanner app<br>
+               2. Point it at each QR code above<br>
+               3. Tap the link that appears to reveal each surprise!<br>
+               4. Scan in order for the full experience 😉</p>
+        </div>
+        
+        <div class="footer">
+            <p>Made with <span class="heart">♥</span> for your birthday!</p>
+        </div>
+    </div>
+</body>
+</html>
